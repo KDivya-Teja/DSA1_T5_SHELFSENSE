@@ -39,7 +39,7 @@ public class ShelfSense {
         }
         input.close();
     }
-    // CO2
+    // CO2: RECURSION
     static void viewBooks(int index) {
         if (index == books.length) return;
         printBook(index);
