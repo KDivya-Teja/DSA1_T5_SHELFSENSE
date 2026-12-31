@@ -53,6 +53,7 @@ public class ShelfSense {
             return;
         }
         boolean found = false;
+        //CO4: Linear Search
         for (int i = 0; i < books.length; i++) {
             if (books[i].toLowerCase().contains(keyword)) {
                 printBook(i);
